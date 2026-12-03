@@ -110,13 +110,6 @@ To contribute:
 
 ## License
 
-This project is open source and released under the MIT License.
+This project is open source and released under the MIT License, allowing free use, modification, and distribution with attribution and inclusion of the original copyright notice.
 
 See the [LICENSE](./LICENSE) file for details.
-
-## Acknowledgements
-
-- Apache NuttX and its contributors
-- Antarikchya Pratisthan Nepal
-- CAMERA project contributors
-- NuttX board and application contributors
