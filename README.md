@@ -39,4 +39,7 @@ NuttX supports a wide variety of platforms. See the full list on the [Supported 
 If you wish to contribute to the NuttX project, read the [Contributing](https://nuttx.apache.org/docs/latest/contributing/index.html) guidelines for information on Git usage, coding standard, workflow and the NuttX principles.
 
 ## License
-The code in this repository is under either the Apache 2 license, or a license compatible with the Apache 2 license. See the [License Page](https://nuttx.apache.org/docs/latest/introduction/licensing.html) for more information.
+
+This project is open source and released under the MIT License.
+
+See the [LICENSE](./LICENSE) file for details.
